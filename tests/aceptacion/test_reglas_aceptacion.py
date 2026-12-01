@@ -1,5 +1,5 @@
 """
-Pruebas de aceptación automatizadas para las historias de Sprint 1 (R1 y R2).
+Pruebas de aceptación automatizadas para las historias de Sprint 1 y Sprint 2 (R1 y R2).
 """
 
 import pytest
@@ -38,11 +38,23 @@ def test_hu6_cancelacion_anticipada_sin_penalizacion():
 
 
 @pytest.mark.aceptacion
+@pytest.mark.xfail(
+    reason="Regla R2 actualizada de 50% a 30% en HU #19; referencia histórica del 50%.",
+    strict=True,
+)
 @pytest.mark.parametrize("horas", [2.0, 10.0, 23.9])
-def test_hu7_cancelacion_intermedia_cincuenta_porciento(horas):
-    """Criterio de aceptación HU #7: Cancelación entre 2h y 24h cobra el 50%."""
+def test_hu7_cancelacion_intermedia_cincuenta_porciento_historico(horas):
+    """Registro histórico HU #7: regla anterior de 50% entre 2h y 24h."""
     cargo = calcular_penalizacion_cancelacion(costo_servicio=200.0, horas_anticipacion=horas)
     assert cargo == 100.0
+
+
+@pytest.mark.aceptacion
+@pytest.mark.parametrize("horas", [2.0, 10.0, 23.9])
+def test_hu19_cancelacion_intermedia_treinta_porciento(horas):
+    """Criterio de aceptación HU #19: Cancelación entre 2h y <24h cobra el 30%."""
+    cargo = calcular_penalizacion_cancelacion(costo_servicio=200.0, horas_anticipacion=horas)
+    assert cargo == 60.0
 
 
 @pytest.mark.aceptacion

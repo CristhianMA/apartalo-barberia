@@ -10,6 +10,7 @@ PRECIO_CORTE: float = 180.0
 PRECIO_BARBA: float = 120.0
 DESCUENTO_COMBO: float = 0.15
 DESCUENTO_FRECUENTE: float = 20.0
+PENALIZACION_INTERMEDIA: float = 0.30
 
 
 def calcular_costo_cita(servicios: List[str], visitas_mes: int = 0) -> float:
@@ -17,10 +18,10 @@ def calcular_costo_cita(servicios: List[str], visitas_mes: int = 0) -> float:
     Calcula el costo total de una cita según la regla R1.
 
     Reglas:
-    - Corte: $180.00 MXN
-    - Barba: $120.00 MXN
-    - Combo (Corte + Barba): 15% de descuento sobre el total combinado ($255.00 MXN base).
-    - Cliente frecuente (>= 5 visitas en el mes): $20.00 MXN de descuento adicional.
+- Corte: $180.00 MXN
+- Barba: $120.00 MXN
+- Combo (Corte + Barba): 15% de descuento sobre el total combinado ($255.00 MXN base).
+- Cliente frecuente (>= 5 visitas en el mes): $20.00 MXN de descuento adicional.
 
     :param servicios: Lista con los nombres de los servicios ('corte', 'barba').
     :param visitas_mes: Cantidad de visitas previas completadas en el mes calendario.
@@ -73,9 +74,9 @@ def calcular_penalizacion_cancelacion(
     Calcula la penalización por cancelación según la regla R2.
 
     Reglas:
-    - >= 24 horas de anticipación: Sin costo (0% de penalización, cargo = $0.00 MXN).
-    - Entre 2 y 24 horas (2 <= horas < 24): 50% del valor del servicio.
-    - Menos de 2 horas (horas < 2) o no se presenta (no_show=True): 100% del valor del servicio.
+- >= 24 horas de anticipación: Sin costo (0% de penalización, cargo = $0.00 MXN).
+- Entre 2 y 24 horas (2 <= horas < 24): 30% del valor del servicio.
+- Menos de 2 horas (horas < 2) o no se presenta (no_show=True): 100% del valor del servicio.
 
     :param costo_servicio: Importe original presupuestado del servicio.
     :param horas_anticipacion: Horas que faltan para la cita al momento de cancelar.
@@ -92,7 +93,7 @@ def calcular_penalizacion_cancelacion(
     if no_show or horas_anticipacion < 2.0:
         cargo = costo_servicio * 1.0
     elif 2.0 <= horas_anticipacion < 24.0:
-        cargo = costo_servicio * 0.50
+        cargo = costo_servicio * PENALIZACION_INTERMEDIA
     else:
         # 24 horas o más
         cargo = 0.0

@@ -13,7 +13,7 @@ Característica: Penalizaciones por cancelación tardía o inasistencia (Regla R
       | costo  | horas | penalizacion |
       | 255.00 | 48.0  | 0.00         |
       | 255.00 | 24.0  | 0.00         |
-      | 200.00 | 23.9  | 100.00       |
-      | 200.00 | 2.0   | 100.00       |
+      | 200.00 | 23.9  | 60.00        |
+      | 200.00 | 2.0   | 60.00        |
       | 180.00 | 1.9   | 180.00       |
       | 180.00 | 0.0   | 180.00       |
