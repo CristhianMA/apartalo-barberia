@@ -25,5 +25,5 @@
 
 - [x] El repositorio y el Project son **públicos**.
 - [x] `pytest` termina en verde.
-- [ ] El tag `v1.0` aparece en GitHub (pestaña **Tags**).
+- [x] El tag `v1.0` aparece en GitHub (pestaña **Tags**).
 - [ ] Subí a Canvas un PDF con los enlaces, mi variante y las 9 capturas.
