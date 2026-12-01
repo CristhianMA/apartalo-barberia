@@ -1,0 +1,20 @@
+Title	URL	Assignees	Status	Linked pull requests	Sub-issues progress
+HU: Calcular costo individual de corte y barba	https://github.com/CristhianMA/apartalo-barberia/issues/3		Liberación		
+Épica: Pasarela de pagos en línea y cobro de anticipos	https://github.com/CristhianMA/apartalo-barberia/issues/1		Historias		
+Épica: Exportación y sincronización de agenda operativa con software contable	https://github.com/CristhianMA/apartalo-barberia/issues/2		Historias		
+HU: Aplicar 15% de descuento por combo corte y barba	https://github.com/CristhianMA/apartalo-barberia/issues/4		Liberación		
+HU: Aplicar descuento de $20 a clientes frecuentes	https://github.com/CristhianMA/apartalo-barberia/issues/5		Liberación		
+HU: Cancelar cita con 24 horas o más de anticipación sin penalización	https://github.com/CristhianMA/apartalo-barberia/issues/6		Liberación		
+HU: Aplicar penalización del 50% por cancelación intermedia	https://github.com/CristhianMA/apartalo-barberia/issues/7		Liberación		
+HU: Cobrar el 100% por cancelación con menos de 2 horas o inasistencia	https://github.com/CristhianMA/apartalo-barberia/issues/8		Liberación		
+HU: Restringir a máximo 3 citas simultáneas por horario	https://github.com/CristhianMA/apartalo-barberia/issues/9		Historias		
+HU: Limitar a una sola cita por cliente al día	https://github.com/CristhianMA/apartalo-barberia/issues/10		Historias		
+HU: Botón accesible de RESERVAR en la interfaz principal	https://github.com/CristhianMA/apartalo-barberia/issues/11		Historias		
+HU: Consulta de agenda diaria para Don Rogelio	https://github.com/CristhianMA/apartalo-barberia/issues/12		Historias		
+HU: Asignación de silla y barbero a la cita	https://github.com/CristhianMA/apartalo-barberia/issues/13		Historias		
+HU: Generar reporte de insumos requeridos para el día siguiente	https://github.com/CristhianMA/apartalo-barberia/issues/14		Historias		
+HU: Reagendar cita con al menos 24 horas de anticipación	https://github.com/CristhianMA/apartalo-barberia/issues/15		Historias		
+RNF-01: Rendimiento del cálculo de tarifas en menos de 5 ms	https://github.com/CristhianMA/apartalo-barberia/issues/16		Historias		
+RNF-02: Validación defensiva y rechazo de montos/servicios ilegales	https://github.com/CristhianMA/apartalo-barberia/issues/17		Historias		
+RNF-03: Cobertura de pruebas unitarias superior al 90%	https://github.com/CristhianMA/apartalo-barberia/issues/18		Historias		
+HU: Cobrar 30% por cancelación intermedia en lugar de 50% (reemplaza a #7)	https://github.com/CristhianMA/apartalo-barberia/issues/19		Historias		
